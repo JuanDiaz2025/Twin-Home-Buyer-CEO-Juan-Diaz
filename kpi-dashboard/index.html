@@ -193,11 +193,14 @@
     </section>
 
     <p class="footnote">
-      Data source: manually transcribed from the Bateman Collective "Facebook" leads tab (2026-07-21). No live feed is connected yet —
-      leads from the Google, Needs Attention, and All Leads tabs still need to be added to <code>data/leads.js</code>.
-      Legacy tag → Call Disposition mapping used for the leads above: "No Contact" → Unresponsive, "Non-Seller | SPAM" → Spam Lead,
-      "Unqualified Seller | Already Listed" → Listed with Realtor, "Non-Seller | Other" (vacant lot) → Out of Buy Box,
-      "Test Lead" → excluded from all KPIs, blank → New.
+      Data source: manually transcribed from the Bateman Collective "All Leads" tab, page 1 of 2026-07-21 (35 rows — the user has
+      indicated the true total is ~55-56, so at least one more page is still missing from <code>data/leads.js</code>). No live feed
+      is connected yet. Legacy tag → Call Disposition mapping used above (best-effort where note text was truncated in the
+      screenshot): "No Contact" → Unresponsive, "Non-Seller | SPAM" → Spam Lead, "Unqualified Seller | Already Listed" → Listed with
+      Realtor, "Unqualified Seller | Poor Location" → Out of Buy Box, "Non-Seller | Other" → Out of Buy Box / Listed with Realtor /
+      Invalid Information depending on the note, "Unqualified Seller | Other" ("we passed") → We Passed, "Qualified | Appointment" →
+      Appointment Completed, "Qualified | Contract" → Opened Escrow or Contract Sent depending on the note, "Test Lead" → excluded
+      from all KPIs, blank → New.
     </p>
   </div>
 </div>
