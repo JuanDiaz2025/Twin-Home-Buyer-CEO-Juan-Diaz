@@ -62,11 +62,11 @@ const LEADS = [
   { id: "L012", date: "2026-06-22T13:09:55", name: "Keshov Sharma", address: "1000 W 26th St unit 213, Austin, TX, USA", phone: "8318692049", email: "prabbhi55@gmail.com", disposition: "Invalid Information", legacyDisposition: "Non-Seller | Other", notes: "Lead submitted a PPC form but would no...", source: "Google", campaign: "23013739190", isTest: false },
 ];
 
-// Monthly ad spend (Facebook + Google combined), transcribed from the
-// Bateman Collective summary tiles. This is a COST figure, not revenue —
-// per the user, Google ads account for the larger share of the cost.
-// Only two months were visible in the screenshots provided, and no
-// Facebook/Google split was given, only that Google costs more.
+// Monthly Google Ads spend, transcribed from the Bateman Collective summary
+// tiles. This is a COST figure, not revenue — and per the user, it is
+// Google Ads spend only, not combined with Facebook. Facebook ad spend is
+// tracked separately and is not reflected here. Only two months were
+// visible in the screenshots provided.
 const AD_SPEND_BY_MONTH = [
   { month: "2026-06", label: "Jun 2026", spend: 22527 },
   { month: "2026-07", label: "Jul 2026", spend: 16660 },
