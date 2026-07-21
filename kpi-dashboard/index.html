@@ -86,9 +86,9 @@
   }
   .tile .label { font-size: 12px; color: var(--text-secondary); margin-bottom: 6px; }
   .tile .value { font-size: 26px; font-weight: 600; line-height: 1.1; font-variant-numeric: proportional-nums; }
-  .tile .delta { font-size: 12px; margin-top: 4px; }
-  .tile .delta.up { color: var(--status-good); }
-  .tile .delta.down { color: var(--status-critical); }
+  .delta { font-size: 12px; margin-top: 4px; }
+  .delta.up { color: var(--status-good); }
+  .delta.down { color: var(--status-critical); }
   .tile .note { font-size: 11px; color: var(--text-muted); margin-top: 6px; }
 
   section.panel {
@@ -165,9 +165,14 @@
     </section>
 
     <section class="panel">
-      <h2>Google Ads spend by month</h2>
-      <div class="panel-sub">Google Ads cost only, transcribed from the Bateman Collective summary tiles. Facebook ad spend is tracked separately and is not included here.</div>
-      <div class="kpi-row" id="revenueRow"></div>
+      <h2>Ad spend by platform</h2>
+      <div class="panel-sub">Cost, not revenue, transcribed from the Bateman Collective summary tiles.</div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Month</th><th class="num">Google Ads</th><th class="num">Facebook Ads</th><th class="num">Total</th><th class="num">Change</th></tr></thead>
+          <tbody id="revenueRow"></tbody>
+        </table>
+      </div>
     </section>
 
     <section class="panel">
@@ -200,8 +205,7 @@
       Realtor, "Unqualified Seller | Poor Location" → Out of Buy Box, "Non-Seller | Other" → Out of Buy Box / Listed with Realtor /
       Invalid Information depending on the note, "Unqualified Seller | Other" ("we passed") → We Passed, "Qualified | Appointment" →
       Appointment Completed, "Qualified | Contract" → Opened Escrow or Contract Sent depending on the note, "Test Lead" → excluded
-      from all KPIs, blank → New. The "Google Ads spend by month" figures are Google Ads cost only, not revenue and not combined
-      with Facebook — Facebook ad spend is tracked separately and is not reflected in these figures or in any total above.
+      from all KPIs, blank → New. "Ad spend by platform" figures are cost, not revenue, confirmed per-platform by the user.
     </p>
   </div>
 </div>
