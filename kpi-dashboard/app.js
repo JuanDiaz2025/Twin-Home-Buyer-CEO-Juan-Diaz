@@ -133,17 +133,19 @@
   function renderRevenue() {
     const el = document.getElementById("revenueRow");
     el.innerHTML = "";
-    REVENUE_BY_MONTH.forEach((m, i) => {
-      const prev = REVENUE_BY_MONTH[i - 1];
+    AD_SPEND_BY_MONTH.forEach((m, i) => {
+      const prev = AD_SPEND_BY_MONTH[i - 1];
       let deltaHtml = "";
       if (prev) {
-        const change = (m.revenue - prev.revenue) / prev.revenue;
-        const dir = change >= 0 ? "up" : "down";
-        deltaHtml = `<div class="delta ${dir}">${change >= 0 ? "▲" : "▼"} ${pct(Math.abs(change))} vs ${prev.label}</div>`;
+        const change = (m.spend - prev.spend) / prev.spend;
+        const arrow = change >= 0 ? "▲" : "▼";
+        // Cost metric: spend going down is good (class "up" = green), spend going up costs more (class "down" = red).
+        const colorClass = change <= 0 ? "up" : "down";
+        deltaHtml = `<div class="delta ${colorClass}">${arrow} ${pct(Math.abs(change))} vs ${prev.label}</div>`;
       }
       const div = document.createElement("div");
       div.className = "tile";
-      div.innerHTML = `<div class="label">${m.label}</div><div class="value">${money(m.revenue)}</div>${deltaHtml}`;
+      div.innerHTML = `<div class="label">${m.label}</div><div class="value">${money(m.spend)}</div>${deltaHtml}`;
       el.appendChild(div);
     });
   }
